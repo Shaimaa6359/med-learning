@@ -1,0 +1,38 @@
+.container {
+  background-color: #f4f8fb;
+  padding: 60px 0px;
+  width: 100%;
+}
+
+.cardTitle {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 40px;
+}
+
+.cardTitle h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.cardTitle p {
+  color: #000000;
+  font-size: 14px;
+}
+
+.cardsContainer {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 24px;
+}
+
+.card {
+  background-color: #f4f8fb;
+  border: none;
+}
+.card img {
+  width: 350px;
+  height: 500px;
+  border-radius: 50px;
+}

@@ -1,0 +1,45 @@
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+.logo img {
+  width: 200px;
+  height: 150.11px;
+  top: 40px;
+  left: 150px;
+}
+.type {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.type ul {
+  display: flex;
+  list-style: none;
+}
+.type ul li a {
+  padding: 10px 50px;
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 20px;
+  transition: 0.3s;
+}
+.type ul li a.active,
+.type ul li a:hover {
+  color: #2c0076;
+  border-bottom: 3px solid #2c0076;
+}
+.language {
+  width: 145px;
+  height: 48px;
+  border-radius: 53px;
+  color: #eeeff2;
+  background: transparent;
+  border: 1px #eeeff2 solid;
+  font-size: 23px;
+}

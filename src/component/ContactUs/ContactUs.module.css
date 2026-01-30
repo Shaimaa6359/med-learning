@@ -1,0 +1,33 @@
+.container {
+  background-color: #2c0076;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 100px 0;
+  padding: 30px 0;
+  gap: 100px;
+  height: 300px;
+}
+.box {
+}
+.box h2 {
+  color: #eef2ff;
+}
+.box p {
+  color: #ffffff;
+}
+
+.box button {
+  background-color: #089b55;
+  color: #ffffff;
+  border-radius: 77px;
+  width: 200px;
+  height: 77px;
+}
+.box button:hover {
+  background-color: #06a14a;
+}
+.box img {
+  width: 450px;
+}
